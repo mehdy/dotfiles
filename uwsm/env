@@ -7,3 +7,7 @@ export QT_QPA_PLATFORM=wayland
 
 # Default to dark mode
 export QT_QPA_PLATFORMTHEME=gtk3    # Qt apps follow the GTK theme (built into qt6-base; qt6ct isn't installed)
+
+# Default editor for apps not started from an interactive shell (e.g. yazi from a keybinding)
+export EDITOR=nvim
+export VISUAL=nvim
