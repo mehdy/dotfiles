@@ -23,6 +23,11 @@ playerctl
 libcanberra
 jq
 python
+pipewire
+pipewire-alsa
+pipewire-audio
+pipewire-pulse
+wireplumber
 pavucontrol
 nm-connection-editor
 thunar
@@ -34,6 +39,8 @@ chafa
 networkmanager-dmenu
 blueman
 fprintd
+tlp
+tlp-rdw
 
 ttf-hack-nerd
 noto-fonts
