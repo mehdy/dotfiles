@@ -63,3 +63,4 @@ kdeconnect
 imagemagick
 net-tools
 bind
+google-cloud-cli
