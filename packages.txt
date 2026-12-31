@@ -39,6 +39,7 @@ chafa
 networkmanager-dmenu
 blueman
 fprintd
+fwupd
 tlp
 tlp-rdw
 
